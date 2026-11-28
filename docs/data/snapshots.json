@@ -1,6 +1,6 @@
 {
   "_schema": "v1. latest is the most recent date key in snapshots[]. Each snapshot holds overall + per-repo completion % and a pointer to the human-readable .md file.",
-  "latest": "2026-11-27",
+  "latest": "2026-11-29",
   "snapshots": [
     {
       "date": "2026-04-24",
@@ -4228,6 +4228,51 @@
         "Praeforma はゲーム画面から仕様に基づく表示を提案。UnityFoundation は Foundation 2.0 などをローカル main に取り込み",
         "Vestigium はログ書き出しを C++ に移行。Revisor は local PR の重複作成を抑止",
         "公開予定の Orbis と Tela は main で進捗と残件を確認。加重完成度72%と個別値は前日から継承"
+      ]
+    },
+    {
+      "date": "2026-11-29",
+      "weighted_completion": 72,
+      "_calc": "完成度を変更できる定量的根拠は取得できず。ローカル main の直前収録日である 2026-11-27 の加重完成度とリポジトリ別完成度を継承。Orbis / Tela の数値完成度は未計測で取得できず。",
+      "md": "snapshots/2026-11-29.md",
+      "repos": {
+        "LUDIARS": 81,
+        "Infra": 91,
+        "AIFormat": 89,
+        "Foedus": 49,
+        "Ars": 64,
+        "Ergo": 93,
+        "Pictor": 90,
+        "Cernere": 93,
+        "Nuntius": 78,
+        "Actio": 91,
+        "Schedula": 48,
+        "Aedilis": 52,
+        "Discutere": 96,
+        "Synergos": 72,
+        "Codex": 65,
+        "Clio": 28,
+        "Signum": 64,
+        "Iter": 65,
+        "Custos": 59,
+        "Susurrus": 77,
+        "Bibliotheca": 61,
+        "Conciliator": 75,
+        "Praeforma": 69,
+        "Tirocinium": 89,
+        "Lector": 30,
+        "Corpus": 84,
+        "Memoria": 95,
+        "Legatus": 47,
+        "Concordia": 98,
+        "Lictor": 92,
+        "Quaestor": 75
+      },
+      "highlights": [
+        "公開集計対象61件の公開状態を確認し、60件のローカル main を集計した。Concordia で3コミット、59件で変更なし。ErgoDLLs のコミット数は対応するローカル checkout が見つからず取得できず。",
+        "Concordia は X の記事と照合資料の本文を Grok X Search で取得し、引用先の投稿を照合するようにした。記事取得専用の Grok 委託には、原文と要約の保存依頼、記事 URL、指定された保存先を初期指示として渡す。",
+        "Concordia は指令の登録時に重複判定キーを確定するようにした。呼び出し元の有効なキーを保持し、キーがない場合は発行する。受け手は再配信された同じ指令の二重実行を防げる。",
+        "公開予定の Orbis と Tela は main で実装状況と残件を確認。加重完成度72%と個別完成度は直前収録値を継承。"
       ]
     }
   ]
