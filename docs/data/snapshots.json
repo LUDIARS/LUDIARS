@@ -1,6 +1,6 @@
 {
   "_schema": "v1. latest is the most recent date key in snapshots[]. Each snapshot holds overall + per-repo completion % and a pointer to the human-readable .md file.",
-  "latest": "2026-11-30",
+  "latest": "2026-12-01",
   "snapshots": [
     {
       "date": "2026-04-24",
@@ -4319,6 +4319,53 @@
         "Concordia、Excubitor、Revisor で審査用の OS 別ビルド依頼の選定・配送と、拠点への導入手順を整備。",
         "Concordia は Slack の知識検索からセッションを開けるようにし、X・Notion の記事取得と評価を委託に移した。UnityFoundation は Unity 6000.6.11f1 に更新し、仕様表示と報告送信の連携を追加。",
         "公開予定の Orbis と Tela は main で実装状況と残件を再確認。加重完成度72%と個別完成度は2026-11-29の値を継承。"
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "weighted_completion": 72,
+      "_calc": "完成度を変更できる定量的根拠は取得できず。ローカル main の直前収録日である 2026-11-30 の加重完成度とリポジトリ別完成度を継承。Orbis / Tela の数値完成度は未計測で取得できず。",
+      "md": "snapshots/2026-12-01.md",
+      "repos": {
+        "LUDIARS": 81,
+        "Infra": 91,
+        "AIFormat": 89,
+        "Foedus": 49,
+        "Ars": 64,
+        "Ergo": 93,
+        "Pictor": 90,
+        "Cernere": 93,
+        "Nuntius": 78,
+        "Actio": 91,
+        "Schedula": 48,
+        "Aedilis": 52,
+        "Discutere": 96,
+        "Synergos": 72,
+        "Codex": 65,
+        "Clio": 28,
+        "Signum": 64,
+        "Iter": 65,
+        "Custos": 59,
+        "Susurrus": 77,
+        "Bibliotheca": 61,
+        "Conciliator": 75,
+        "Praeforma": 69,
+        "Tirocinium": 89,
+        "Lector": 30,
+        "Corpus": 84,
+        "Memoria": 95,
+        "Legatus": 47,
+        "Concordia": 98,
+        "Lictor": 92,
+        "Quaestor": 75
+      },
+      "highlights": [
+        "公開集計対象61件の公開状態を確認し、60件のローカル main を集計した。8件で34コミット、52件で変更なし。ErgoDLLs は対応するローカル checkout が見つからず、コミット数を取得できず。",
+        "Concordia はチーム相談に返信予定を知らせ、投稿順に資料の根拠を添えて返信するようにした。Actio は子会社チームの同期設定を更新した。",
+        "Concordia と Lictor は指示の配送失敗を通知するようにし、Concordia は記事評価の委託で待機時間と実行時間を分けた。Revisor は OS 別コードと自社ヘッダーの審査証跡を改善した。",
+        "Praeforma は Notion のタスク同期と Unity シーン別の仕様表示を追加。UnityFoundation は遠隔の仕様パネルと Unity 6.6 の再生開始・描画設定を改善した。",
+        "Excubitor は共有用と明示した値の読み書きに対応。LUDIARS は 2026-11-30 の日報を取り込んだ。",
+        "公開予定の Orbis と Tela は main で実装状況と残件を再確認。加重完成度72%と個別完成度は2026-11-30の値を継承。"
       ]
     }
   ]
