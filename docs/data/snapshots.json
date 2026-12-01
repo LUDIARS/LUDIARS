@@ -1,6 +1,6 @@
 {
   "_schema": "v1. latest is the most recent date key in snapshots[]. Each snapshot holds overall + per-repo completion % and a pointer to the human-readable .md file.",
-  "latest": "2026-12-01",
+  "latest": "2026-12-02",
   "snapshots": [
     {
       "date": "2026-04-24",
@@ -4366,6 +4366,53 @@
         "Praeforma は Notion のタスク同期と Unity シーン別の仕様表示を追加。UnityFoundation は遠隔の仕様パネルと Unity 6.6 の再生開始・描画設定を改善した。",
         "Excubitor は共有用と明示した値の読み書きに対応。LUDIARS は 2026-11-30 の日報を取り込んだ。",
         "公開予定の Orbis と Tela は main で実装状況と残件を再確認。加重完成度72%と個別完成度は2026-11-30の値を継承。"
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "weighted_completion": 72,
+      "_calc": "完成度を変更できる定量的根拠は取得できず。直前収録日 2026-12-01 の加重完成度とリポジトリ別完成度を継承。Orbis / Tela の数値完成度は未計測で取得できず。",
+      "md": "snapshots/2026-12-02.md",
+      "repos": {
+        "LUDIARS": 81,
+        "Infra": 91,
+        "AIFormat": 89,
+        "Foedus": 49,
+        "Ars": 64,
+        "Ergo": 93,
+        "Pictor": 90,
+        "Cernere": 93,
+        "Nuntius": 78,
+        "Actio": 91,
+        "Schedula": 48,
+        "Aedilis": 52,
+        "Discutere": 96,
+        "Synergos": 72,
+        "Codex": 65,
+        "Clio": 28,
+        "Signum": 64,
+        "Iter": 65,
+        "Custos": 59,
+        "Susurrus": 77,
+        "Bibliotheca": 61,
+        "Conciliator": 75,
+        "Praeforma": 69,
+        "Tirocinium": 89,
+        "Lector": 30,
+        "Corpus": 84,
+        "Memoria": 95,
+        "Legatus": 47,
+        "Concordia": 98,
+        "Lictor": 92,
+        "Quaestor": 75
+      },
+      "highlights": [
+        "公開集計対象61件の公開状態を確認し、60件のローカル main を集計した。5件で22コミット、55件で変更なし。ErgoDLLs は対応するローカル checkout が見つからず、コミット数を取得できず。",
+        "Concordia と Lictor は起動時の依頼文を引数で渡すようにした。Concordia は依頼の未着を通知して再送し、起動保留や判断待ちも関係するセッションに知らせる。停止時の記録にはメモリ使用量とガベージコレクション時間を追加した。",
+        "Concordia は相談の技術レベルを3段階で判定し、事前ヒアリングの担当を Discord ロールから選ぶようにした。記事受付は Discord のリアクションから開始でき、監視チャンネルの自動受付を設定で切り替えられる。",
+        "Ergo は音声制作のデモ例を追加し、Studio の音声タブとログ表示を調整した。UnityFoundation は遠隔確認用サーバを Excubitor に登録し、GameLauncher から接続できるようにした。",
+        "LUDIARS は 2026-12-01 の日報を取り込んだ。",
+        "公開予定の Orbis と Tela は main で実装状況と残件を再確認。加重完成度72%と個別完成度は2026-12-01の値を継承。"
       ]
     }
   ]
