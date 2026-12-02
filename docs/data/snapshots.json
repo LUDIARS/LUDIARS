@@ -1,6 +1,6 @@
 {
   "_schema": "v1. latest is the most recent date key in snapshots[]. Each snapshot holds overall + per-repo completion % and a pointer to the human-readable .md file.",
-  "latest": "2026-12-02",
+  "latest": "2026-12-03",
   "snapshots": [
     {
       "date": "2026-04-24",
@@ -4413,6 +4413,52 @@
         "Ergo は音声制作のデモ例を追加し、Studio の音声タブとログ表示を調整した。UnityFoundation は遠隔確認用サーバを Excubitor に登録し、GameLauncher から接続できるようにした。",
         "LUDIARS は 2026-12-01 の日報を取り込んだ。",
         "公開予定の Orbis と Tela は main で実装状況と残件を再確認。加重完成度72%と個別完成度は2026-12-01の値を継承。"
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "weighted_completion": 72,
+      "_calc": "完成度を変更できる定量的根拠は取得できず。直前収録日 2026-12-02 の加重完成度とリポジトリ別完成度を継承。Orbis / Tela の数値完成度は未計測で取得できず。",
+      "md": "snapshots/2026-12-03.md",
+      "repos": {
+        "LUDIARS": 81,
+        "Infra": 91,
+        "AIFormat": 89,
+        "Foedus": 49,
+        "Ars": 64,
+        "Ergo": 93,
+        "Pictor": 90,
+        "Cernere": 93,
+        "Nuntius": 78,
+        "Actio": 91,
+        "Schedula": 48,
+        "Aedilis": 52,
+        "Discutere": 96,
+        "Synergos": 72,
+        "Codex": 65,
+        "Clio": 28,
+        "Signum": 64,
+        "Iter": 65,
+        "Custos": 59,
+        "Susurrus": 77,
+        "Bibliotheca": 61,
+        "Conciliator": 75,
+        "Praeforma": 69,
+        "Tirocinium": 89,
+        "Lector": 30,
+        "Corpus": 84,
+        "Memoria": 95,
+        "Legatus": 47,
+        "Concordia": 98,
+        "Lictor": 92,
+        "Quaestor": 75
+      },
+      "highlights": [
+        "公開集計対象61件の公開状態を確認し、60件のローカル main を集計した。3件で16コミット、57件で変更なし。ErgoDLLs は対応するローカル checkout が見つからず、コミット数を取得できず。",
+        "Concordia は、事前点検済みの対象タスクを承認待ちなしで委託できるようにし、作業範囲が明記された依頼は本文に沿って着手するようにした。",
+        "Concordia は、人同士の非公開相談用の Discord コマンドを追加した。Discord 配送の停止を検知して理由を記録し、Webhook の準備待ちにも上限を設けた。",
+        "UnityFoundation は、遠隔確認用の仕様パネルから同じ PC の Praeforma を参照できるようにした。LUDIARS は 2026-12-02 の日報を取り込んだ。",
+        "公開予定の Orbis と Tela は main で実装状況と残件を再確認。加重完成度72%と個別完成度は2026-12-02の値を継承。"
       ]
     }
   ]
