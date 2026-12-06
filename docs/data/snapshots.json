@@ -1,6 +1,6 @@
 {
   "_schema": "v1. latest is the most recent date key in snapshots[]. Each snapshot holds overall + per-repo completion % and a pointer to the human-readable .md file.",
-  "latest": "2026-12-06",
+  "latest": "2026-12-07",
   "snapshots": [
     {
       "date": "2026-04-24",
@@ -4552,6 +4552,52 @@
         "Quaestor はレシートと書類のスキャンを分け、レシートの取り込みで処理しきれなかった画像を書類の確認対象に回すようにした（1コミット）。",
         "Synergos は UDP 通信の依存ライブラリ quinn-udp を 0.5.16 に更新した（1コミット）。",
         "公開予定の Orbis と Tela は期間内の main の変更が0件。実装状況と残件を再確認し、カタログの記載を継承した。加重完成度は72%。"
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "weighted_completion": 72,
+      "_calc": "完成度を変更できる定量的根拠は取得できず。直前収録日 2026-12-06 の加重完成度とリポジトリ別完成度を継承。Orbis / Tela の数値完成度は未計測で取得できず。",
+      "md": "snapshots/2026-12-07.md",
+      "repos": {
+        "LUDIARS": 81,
+        "Infra": 91,
+        "AIFormat": 89,
+        "Foedus": 49,
+        "Ars": 64,
+        "Ergo": 93,
+        "Pictor": 90,
+        "Cernere": 93,
+        "Nuntius": 78,
+        "Actio": 91,
+        "Schedula": 48,
+        "Aedilis": 52,
+        "Discutere": 96,
+        "Synergos": 72,
+        "Codex": 65,
+        "Clio": 28,
+        "Signum": 64,
+        "Iter": 65,
+        "Custos": 59,
+        "Susurrus": 77,
+        "Bibliotheca": 61,
+        "Conciliator": 75,
+        "Praeforma": 69,
+        "Tirocinium": 89,
+        "Lector": 30,
+        "Corpus": 84,
+        "Memoria": 95,
+        "Legatus": 47,
+        "Concordia": 98,
+        "Lictor": 92,
+        "Quaestor": 75
+      },
+      "highlights": [
+        "公開登録61件の公開状態を確認し、60件のローカル main を集計した。4件で計5コミット、56件で変更なし。ErgoDLLs は対応するローカル checkout が見つからず、コミット数を取得できず。",
+        "Cernere はサービス別の MCP OAuth と端末鍵によるトークン更新を追加した。Corpus は Cernere OAuth とホスト管理ツールの利用権限を連携した（各1コミット）。",
+        "Quaestor は年次の収入・支出グラフを追加し、給与明細の年を和暦表記の支給期間や対象年から判定するようにした（2コミット）。",
+        "LUDIARS は2026-12-06の日報を取り込んだ（1コミット）。",
+        "公開予定の Orbis と Tela は期間内の main の変更が各0件。実装状況と残件を main で確認し、カタログの記載を継承した。"
       ]
     }
   ]
