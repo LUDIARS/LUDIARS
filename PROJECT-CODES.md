@@ -120,6 +120,7 @@
 | Ex | [Excubitor](https://github.com/LUDIARS/Excubitor) | サービス監視 + 運用コア + ランチャー |
 | Fa | [Famulus](https://github.com/LUDIARS/Famulus) | ローカル LLM スポナー + 黒箱モデル切り替え機 |
 | Lg | [Legatus](https://github.com/LUDIARS/Legatus) | 個人 PC 常駐の LUDIARS サービス代理人 (OwnTracks → Actio forwarder) |
+| Nx | [Nexus](https://github.com/LUDIARS/Nexus) | 個人契約での AI タスク処理 (スタンピード、残量によるプロバイダ選択、dots / Muse / Duet の受け口)。Concordia からの分割先、C++ |
 
 ## Ars プラグイン
 
