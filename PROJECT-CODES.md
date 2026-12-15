@@ -86,7 +86,8 @@
 | Ag | [Augur](https://github.com/LUDIARS/Augur) | 目的駆動のテスト計画 & 修正方針サービス (テストは実行せず計画と方針を返す託宣) |
 | Ob | [Orbis](https://github.com/LUDIARS/Orbis) | 関心グラフ・ブラウザ (Electron zero-patch Chromium。1 関心 = 1 グラフ = 1 ウインドウ、用途別 Habitus、Cc 専用 Vinculum MCP) |
 | Mm | [Memoria](https://github.com/LUDIARS/Memoria) | Web ブックマーキング + RAG + タスク |
-| Cs | [Custos](https://github.com/LUDIARS/Custos) | 遠隔テストランナー |
+| Cs | [Custos](https://github.com/LUDIARS/Custos) | 遠隔テストランナー (退役 2026-12、Node 版は Odeum の odeum-runner へ統合。Unity ブリッジの正本も Odeum。アーカイブ予定) |
+| Od | [Odeum](https://github.com/LUDIARS/Odeum) | 配信・遠隔プレイ基盤 + 遠隔テストランナー odeum-runner (Custos の後継、port 7676 / 4649) |
 | Su | [Susurrus](https://github.com/LUDIARS/Susurrus) | ローカル先行チャット (Cernere auth + Synergos P2P) |
 | Bb | [Bibliotheca](https://github.com/LUDIARS/Bibliotheca) | 本 / 機材 貸出台帳 (ISBN / QR スキャン + admin 返却) |
 | Qs | [Quaestor](https://github.com/LUDIARS/Quaestor) | 個人会計自動化 (レシート撮影 + 取込 + 照合) |
@@ -138,7 +139,7 @@
   単独表記は文脈で判断する。
 - Cocoiru など repo に紐づかない子モジュールはフルネーム運用。
 - C 系が多いので注意: Cc=Concordia / Ci=Canalis / Cl=Clio / Cn=Conciliator /
-  Co=Corpus / Cr=Cernere / Cs=Custos / Ca=Calicula / Cu=Curare / Cx=Codex /
+  Co=Corpus / Cr=Cernere / Cs=Custos (退役、後継は Od=Odeum) / Ca=Calicula / Cu=Curare / Cx=Codex /
   Cy=Curia。
 - 大文字・小文字を区別する (`At` ≠ `at`、`KS` ≠ `Ks`)。
 - LUDIARS 外の private リポは本表に載せない。正本は Concordia の project-code

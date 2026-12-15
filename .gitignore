@@ -6,3 +6,6 @@ node_modules/
 
 # Anatomia のローカル状態 (ドメイン定義の正本は spec/domains/)
 .anatomia/
+
+# Anatomia などが書くローカルのログ (Revisor の自動修正で main に入った 2026-12-13 分を外す)
+/logs/

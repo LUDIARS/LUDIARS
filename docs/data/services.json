@@ -410,7 +410,7 @@
       "icon": "🛡",
       "category": "asset",
       "purpose": "ワークフロー",
-      "summary": "遠隔テストランナー。apps.json で対象を宣言、ホスト ffmpeg/nut-js を ergo_custos でバイパス、Phase 2 で WebRTC capture / Cernere 認証 / Android 対応",
+      "summary": "退役 (2026-12、後継は Odeum の odeum-runner。Unity ブリッジの正本も Odeum)。旧: 遠隔テストランナー。apps.json で対象を宣言、ホスト ffmpeg/nut-js を ergo_custos でバイパス、Phase 2 で WebRTC capture / Cernere 認証 / Android 対応",
       "stack": [
         "Hono",
         "ws",

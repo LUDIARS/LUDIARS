@@ -33,6 +33,9 @@
     },
     {
       "pathPattern": "(^|/)test/aio-setup[.]test[.]mjs$"
+    },
+    {
+      "pathPattern": "(^|/)test/snapshots-data[.]test[.]mjs$"
     }
   ]
 }

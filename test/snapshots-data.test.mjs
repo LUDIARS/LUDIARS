@@ -52,10 +52,10 @@ test("snapshot catalog keeps a unique, resolvable latest entry", async () => {
   const latestMarkdown = await readFile(resolve(repoRoot, "docs", latest.md), "utf8");
   assert.match(
     latestMarkdown,
-    new RegExp(`^# LUDIARS Services Daily Report — ${latest.date}$`, "mu"),
+    new RegExp(`^# LUDIARS Services Progress — ${latest.date}$`, "mu"),
     "latest Markdown heading must identify the snapshot date",
   );
-  for (const section of ["今日の要約", "ワークストリーム別の変更", "集計上の制約", "完成度", "集計ルール"]) {
+  for (const section of ["今回の更新", "進んだこと", "公開予定のサービス", "集計根拠", "完成度"]) {
     assert.match(latestMarkdown, new RegExp(`^## ${section}$`, "mu"));
   }
   const reportingStart = new Date(`${latest.date}T00:00:00Z`);
@@ -63,8 +63,8 @@ test("snapshot catalog keeps a unique, resolvable latest entry", async () => {
   const reportingStartDate = reportingStart.toISOString().slice(0, 10);
   assert.match(
     latestMarkdown,
-    new RegExp(`${reportingStartDate} 03:00 から ${latest.date} 03:00 \\(Asia/Tokyo\\)`, "u"),
+    new RegExp(`集計期間は ${reportingStartDate} 03:00(?::\\d{2})? 超から ${latest.date} 03:00(?::\\d{2})? まで（JST）`, "u"),
     "latest Markdown must state the preceding 24-hour reporting window",
   );
-  assert.match(latestMarkdown, /local `main`/u, "latest Markdown must identify local main as the source");
+  assert.match(latestMarkdown, /ローカル `main`/u, "latest Markdown must identify local main as the source");
 });

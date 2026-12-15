@@ -15,6 +15,8 @@
 //     Foundation, Conciliator
 //   - Tauri デスクトップ専用 (host port bind 無し): Hora, Calicula
 //   - obsolete: Excubitor (Concordia に統合済み)
+//   - C++ の常駐サーバ: odeum-runner (Odeum、port 7676 / 4649。旧 Custos の Node 版を置き換え。
+//     npm で起動しないので Excubitor の定義 Odeum/excubitor.catalog.yaml から起動する)
 //   - npm package のみ (サービス本体無し): Actio-PublicModules, Actio-SchoolModules
 //   - 計画段階で未起動: Discutere, Educatus, Ludus, Voluptas
 //
@@ -144,15 +146,6 @@ export const SERVICES = [
     needsCernere: true,
     hasEnvCli: true,
     note: '施設予約 + 日程登録。 Corpus pilot',
-  },
-  {
-    id: 'custos',
-    displayName: 'Custos (test runner)',
-    repoDir: '../Custos',
-    port: 17777,
-    needsCernere: false,
-    hasEnvCli: false,
-    note: '遠隔テストランナー',
   },
   {
     id: 'corpus',

@@ -48,7 +48,8 @@ LUDIARS org の全リポジトリを **作る目的の方向性** で 5 種に�
 | — | [Conexus](https://github.com/LUDIARS/Conexus) | LUDIARS サービスへ Discord / Slack 連携を追加する統合ゲートウェイ |
 | Pf | [Praeforma](https://github.com/LUDIARS/Praeforma) | 仕様書 ↔ 実装連携 |
 | Cn | [Conciliator](https://github.com/LUDIARS/Conciliator) | バイナリ / 非マージファイルの作業衝突検知 |
-| Cs | [Custos](https://github.com/LUDIARS/Custos) | 遠隔テストランナー |
+| Cs | [Custos](https://github.com/LUDIARS/Custos) | 遠隔テストランナー (退役 2026-12、Node 版は Odeum の odeum-runner へ統合。Unity ブリッジの正本も Odeum。アーカイブ予定) |
+| Od | [Odeum](https://github.com/LUDIARS/Odeum) | 遠隔テストランナー odeum-runner (Custos の後継) |
 | At / A | [Actio](https://github.com/LUDIARS/Actio) | タスク管理基盤 |
 | Sc | [Schedula](https://github.com/LUDIARS/Schedula) | 予定 / カレンダー基盤 |
 | Ae | [Aedilis](https://github.com/LUDIARS/Aedilis) | 施設予約 + 予定登録/反映 |
