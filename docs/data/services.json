@@ -637,9 +637,9 @@
       "icon": "🌊",
       "category": "asset",
       "purpose": "データ",
-      "summary": "crawl→clean→saveを契約で接続する共有データ取込パイプライン。",
+      "summary": "crawl→clean→saveを契約で接続する共有データ取込パイプライン。C++20のライブラリと実行ファイルcanalisで配布する。",
       "stack": [
-        "TypeScript",
+        "C++20",
         "Data pipeline"
       ]
     },
