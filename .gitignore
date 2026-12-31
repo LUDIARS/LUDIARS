@@ -1,7 +1,7 @@
 node_modules/
 .setup-config.json
 .env
-# scripts/infisical.mjs setup-batch の shared credentials + per-service projectId 設定
+# 廃止した Infisical 一括操作の設定。手元に残っていれば認証情報を含むのでコミットしない
 .infisical-batch.json
 
 # Anatomia のローカル状態 (ドメイン定義の正本は spec/domains/)

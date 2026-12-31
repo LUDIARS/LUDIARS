@@ -26,7 +26,6 @@ const SERVICES = {
     category: "infra",
     required: false,
     hasDocker: true,
-    hasEnvCli: false,
     envExample: ".env.example",
   },
   cernere: {
@@ -36,7 +35,6 @@ const SERVICES = {
     category: "backend",
     required: false,
     hasDocker: true,
-    hasEnvCli: true,
     envExample: ".env.example",
   },
   schedula: {
@@ -46,7 +44,6 @@ const SERVICES = {
     category: "backend",
     required: false,
     hasDocker: true,
-    hasEnvCli: true,
     envExample: ".env.example",
   },
   curare: {
@@ -56,7 +53,6 @@ const SERVICES = {
     category: "backend",
     required: false,
     hasDocker: true,
-    hasEnvCli: false,
     envExample: "curare-server/.env.example",
   },
   ars: {
@@ -66,7 +62,6 @@ const SERVICES = {
     category: "frontend",
     required: false,
     hasDocker: false,
-    hasEnvCli: true,
     envExample: null,
   },
   discutere: {
@@ -76,7 +71,6 @@ const SERVICES = {
     category: "backend",
     required: false,
     hasDocker: false,
-    hasEnvCli: false,
     envExample: ".env.example",
   },
   imperativus: {
@@ -86,7 +80,6 @@ const SERVICES = {
     category: "backend",
     required: false,
     hasDocker: false,
-    hasEnvCli: false,
     envExample: null,
   },
 };
@@ -141,7 +134,6 @@ async function interactiveSetup() {
   console.log();
 
   const env = (await ask("環境を選択 (dev/prod) [dev]: ")).trim() || "dev";
-  const useInfisical = await yesNo("Infisical でシークレット管理しますか?", false);
   const useLocalInfra = await yesNo("Infra (PostgreSQL/Redis) をローカルで起動しますか?", true);
   const externalBackendUrl = useLocalInfra
     ? null
@@ -206,48 +198,29 @@ async function interactiveSetup() {
   console.log("── Step 5: 環境変数設定 ──────────────────────");
   console.log();
 
-  if (useInfisical) {
-    console.log("Infisical モード:");
-    console.log("  各サービスで Infisical プロジェクトを作成し、以下を実行してください:");
-    console.log();
-    for (const key of selectedServices) {
-      const svc = SERVICES[key];
-      if (!svc.hasEnvCli) continue;
-      const path = servicePath(svc);
-      console.log(`  [${svc.name}]`);
-      console.log(`    cd ${path}`);
-      console.log(`    npm run env:setup        # Infisical 認証設定`);
-      console.log(`    npm run env:initialize   # デフォルト値を登録`);
-      console.log(`    npm run env:env          # .env 生成`);
-      console.log();
-    }
-  } else {
-    console.log(".env ファイルモード:");
-    console.log();
-    for (const key of selectedServices) {
-      const svc = SERVICES[key];
-      if (!svc.envExample) continue;
-      const path = servicePath(svc);
-      const examplePath = resolve(path, svc.envExample);
-      const envPath = resolve(dirname(examplePath), ".env");
+  for (const key of selectedServices) {
+    const svc = SERVICES[key];
+    if (!svc.envExample) continue;
+    const path = servicePath(svc);
+    const examplePath = resolve(path, svc.envExample);
+    const envPath = resolve(dirname(examplePath), ".env");
 
-      if (existsSync(envPath)) {
-        console.log(`  ✓ ${svc.dir}/.env — 既に存在`);
-      } else if (existsSync(examplePath)) {
-        const content = readFileSync(examplePath, "utf-8");
-        writeFileSync(envPath, content);
-        console.log(`  📝 ${svc.dir}/.env — .env.example からコピーしました`);
-        console.log(`     → ${envPath} を編集してください`);
-      } else {
-        console.log(`  ⚠ ${svc.dir} — .env.example が見つかりません`);
-      }
+    if (existsSync(envPath)) {
+      console.log(`  ✓ ${svc.dir}/.env — 既に存在`);
+    } else if (existsSync(examplePath)) {
+      const content = readFileSync(examplePath, "utf-8");
+      writeFileSync(envPath, content);
+      console.log(`  📝 ${svc.dir}/.env — .env.example からコピーしました`);
+      console.log(`     → ${envPath} を編集してください`);
+    } else {
+      console.log(`  ⚠ ${svc.dir} — .env.example が見つかりません`);
     }
+  }
 
-    if (externalBackendUrl) {
-      console.log();
-      console.log(`  外部バックエンド: ${externalBackendUrl}`);
-      console.log("  各 .env の接続先を上記 URL に変更してください。");
-    }
+  if (externalBackendUrl) {
+    console.log();
+    console.log(`  外部バックエンド: ${externalBackendUrl}`);
+    console.log("  各 .env の接続先を上記 URL に変更してください。");
   }
 
   console.log();
@@ -263,7 +236,7 @@ async function interactiveSetup() {
   }
 
   // 設定を保存
-  const config = { selectedServices, env, useInfisical, useLocalInfra, externalBackendUrl };
+  const config = { selectedServices, env, useLocalInfra, externalBackendUrl };
   writeFileSync(resolve(__dirname, ".setup-config.json"), JSON.stringify(config, null, 2));
   console.log();
   console.log("✓ 設定を .setup-config.json に保存しました。");
@@ -300,14 +273,7 @@ async function startServices(services, env) {
     const path = servicePath(svc);
     const profile = env === "prod" ? "prod" : "dev";
 
-    if (svc.hasEnvCli) {
-      console.log(`[${svc.name}] env-cli で起動...`);
-      try {
-        run(`npm run env:up`, { cwd: path });
-      } catch {
-        console.log(`  ⚠ env:up 失敗。手動で起動してください。`);
-      }
-    } else if (existsSync(resolve(path, "docker-compose.yaml"))) {
+    if (existsSync(resolve(path, "docker-compose.yaml"))) {
       console.log(`[${svc.name}] docker compose up -d...`);
       try {
         run(`docker compose --profile ${profile} up -d`, { cwd: path });
